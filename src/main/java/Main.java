@@ -30,5 +30,6 @@ public class Main {
 
         System.out.println("Сумма вегетарианских продуктов: "
                 + cart.getVegetarianTotalWithoutDiscount());
+
     }
 }
